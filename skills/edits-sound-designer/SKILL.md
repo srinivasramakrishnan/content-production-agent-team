@@ -40,10 +40,12 @@ When a great licensed song has a clean instrumental intro (e.g., `0.0–14.5s`) 
 
 ## 4. Sparse, Restraint-First SFX (Always Last!)
 Following the "SFX last, restraint first" rule:
+- **Music-Tone Match (HARD RULE):** Every SFX must match the emotional world of the music track. Never layer harsh mechanical, robot, or sci-fi whirs over soft acoustic piano or orchestral music — if the visuals already show motion (e.g., a 360° spin), let the music carry it with zero SFX.
 - **Maximum 1 Whoosh** on the single biggest narrative/beat cut (e.g., `Whoosh (airy) 8`, `vol: 0.25–0.30`). Remove stray Whooshes from other cuts.
-- **Soft Pops (`Popup (cute)`, `vol: 0.20–0.28`)** ONLY on real physical completions or VFX landings (e.g., when a 180°→0° flip lands at `0°`, or when a physical action/letter finishes — visually verified frame-by-frame via `captureFrame`).
-- Never spam SFX on every text pop-up, every cut, or every beat.
-- Keep authentic natural room/action audio audible underneath the music mix.
+- **Soft Pops / Completion Chime:** Use `Popup (cute)` (`vol: 0.20–0.38`) only on crisp kinetic landings (e.g., name pop-ins, flip landings), or **one** soft completion chime (`Ding (magic)`, `vol: 0.22–0.28`) when a finished creation appears. Never spam SFX on every text card or every cut.
+- **Match Timbre to Subject:** Never put a small-dog yap on a large dog or mismatched foley on a real object.
+- **Visual-Swap SFX Sweep:** Whenever a video clip is replaced (e.g., swapping a printer timelapse for finished real-print clips), immediately delete any SFX that belonged to the old visual (like printer whirs) so audio never contradicts the new footage.
+- Keep authentic natural room/action audio audible underneath the music mix, and ensure **all SFX stay quieter than the music**.
 - Reset playhead (`seek(0)`) and run `saveProject` when done.
 
 ---
@@ -51,7 +53,8 @@ Following the "SFX last, restraint first" rule:
 ## 5. Sound Designer Self-Eval Gate (DO NOT DELIVER AUDIO MIX IF…)
 Before signing off on the audio mix, verify every item passes:
 - [ ] **60-Second Licensed Cap:** Total licensed music on the timeline (including any muted or stacked clips) is strictly ≤60s, and all unused audition tracks are deleted.
+- [ ] **Timeline Tail Audit (`elements` check):** Inspect all audio element `endTime` values via `elements` — zero SFX or music clips extend past the final video frame (Edits can append an SFX to the end of the audio track after a delete!).
+- [ ] **Music-Tone & Visual Consistency:** Zero SFX clash with the music's mood (e.g., no robot whirs over soft piano) and zero stale SFX remain from replaced clips (e.g., no printer whir over finished prints).
 - [ ] **No Awkward Vocal Cuts:** Instrumental tracks or looped acoustic intros never clip mid-lyric at the end of the reel.
-- [ ] **Restraint-First SFX:** At most 1 Whoosh on the single biggest narrative transition; soft Pops only on verified physical landings (zero SFX spam on text cards).
-- [ ] **Audible Mix & Clean Fades:** Music volume is explicitly set (`0.65–0.80`), gentle fade-in/out applied, and natural room/action audio stays gently audible underneath where appropriate.
+- [ ] **Restraint-First & Quieter Than Music:** All SFX are sparse, timbre-accurate, and strictly quieter than the music bed.
 - [ ] **Saved Cleanly:** Playhead reset to `0.0` (`seek(0)`) and `saveProject` completed.

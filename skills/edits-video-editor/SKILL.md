@@ -30,26 +30,35 @@ Follow strict studio order:
 
 ---
 
-## 3. Typography & Visual-Load Rules
+## 3. Typography, Contrast & Visual-Load Rules
+- **No Thin White Text on Bright Footage (HARD RULE):** Never place bare or thin white text with only a drop shadow over white subjects, white prints, bright skies, or laptop screens. Use **bold sans-serif white text on a solid black pill at ~80% opacity (`rgba(0,0,0,204)`)**, large enough to read at arm's length at 50% screen brightness. (Pre-render crisp anti-aliased pills onto staged clips via Pillow/FFmpeg if Edits' native text lacks a solid pill backing.)
 - **No Bubble / Distracting Word-Popping by Default:** Avoid cartoon bubble fonts and word-by-word reveal animations (they force viewers to chase popping words right up to the cut).
-- **Clean Brand Font + Instant Readability:** Set the brand's clean sans-serif font (e.g., `setTextFont(family="AvenirNext-Bold")` or `IGUIBetav9-Heavy`) and `setTextAnimation(animation="none")` so the entire phrase appears immediately on frame 1.
+- **Clean Brand Font + Instant Readability:** Set the brand's clean bold sans-serif font (e.g., `AvenirNext-Bold`) and `setTextAnimation(animation="none")` so the entire phrase appears immediately on frame 1.
 - **Reels Safe Zones (Normalized `0..1`, top-left origin):**
-  - Upper text / above-subject: `y = 0.22–0.26`
-  - Lower text: `y = 0.71–0.82` (never below `0.85` where IG caption UI sits)
-  - Never let text overlap hands, hero subjects, or tabs — adjust `size` (e.g. `24 pt`) and `y` until completely clear.
+  - Upper text / above-subject: `y = 0.18–0.23`
+  - Lower text: `y = 0.78–0.83` (never below `0.85` where IG caption UI sits)
+  - **Never place text over a human or pet face**, hands, or hero prints — split top/bottom or adjust `y` until completely clear.
 - **Edits MCP Tip:** To resize/retime text overlays cleanly, prefer `editText`, `setTextPosition`, or `selectById` + `delete` + `addText` (avoid `trim` on text overlays, which can expand durations unexpectedly).
 
 ---
 
-## 4. Restraint-First VFX Patterns
+## 4. Cleanup & Restraint-First VFX Patterns
+- **Screen-Capture Cursor Removal:** Inspect every screen recording frame-by-frame; eliminate visible mouse cursors via clean cropping or `ffmpeg` `delogo` before importing to Edits.
+- **Dark Timelapse Lift:** Brighten underexposed printer/desk timelapses (`eq=brightness=0.12–0.16:contrast=1.20:gamma=1.30–1.35`, subtle `unsharp`) so white subjects never look like flat white blobs on a dark bed.
+- **Emotional Hero Still Push-In (`100% → 105%`):** For a closing real-world hero still (human/pet with creation), apply a gentle `100% → 105%` slow push-in only — **no pan, no flashy transition, keep wide** so the face dominates and minor object artifacts stay subtle.
 - **Flip Reveal (`180° → 0°`):** `setTransformKeyframes` with `[{"time": 0.0, "x": 0.5, "y": 0.5, "scale": 1.0, "rotationDegrees": 180}, {"time": 0.4, "x": 0.5, "y": 0.5, "scale": 1.0, "rotationDegrees": 0}]` + `setKeyframeEasing(seconds=0, preset=2)` (**Ease Out**). Only rotate the video clip — never rotate text overlays.
-- **Detail Punch-In (`100% → 130% → 100%`):** `setTransformKeyframes` at `0.05s` (`1.0`) → `+0.4s` (`1.3`) → `+0.5s` (`1.0`), `x=0.5, y=0.5`, with `preset=3` (**Ease In-Out**). Never exceed `130%` or crop out the hero subject.
+- **Detail Punch-In (`100% → 115–130% → 100%`):** `setTransformKeyframes` with `preset=3` (**Ease In-Out**). Never exceed `130%` or crop out the hero subject.
 
 ---
 
-## 5. Mandatory Visual QA (`captureFrame`)
-After any text, crop, or VFX change, call `captureFrame(times="...")` across every modified beat and inspect **every frame** via `read_file`:
-- Zero privacy violations (e.g., zero child face)
-- Zero awkward line wraps or text touching hero subjects
-- VFX keyframes verified at start, mid-motion, and landing frames
-- Reset playhead to `0.0` (`seek(0)`) and run `saveProject` when done.
+## 5. Mandatory Visual QA (`frameSheet` / `captureFrame`) & Editor Self-Eval Gate
+After any text, crop, or VFX change, render a full-beat `frameSheet(times="...")` and inspect **every frame** via `read_file` as if watching **muted, at arm's length, at 50% brightness**.
+
+**DO NOT DELIVER OR EXPORT IF:**
+- [ ] Any text card is thin white text without a high-contrast solid pill backing over bright/white footage.
+- [ ] Any text overlaps a hero face, pet face, or primary subject.
+- [ ] Any mouse cursor is still visible in a screen recording or 360° turntable.
+- [ ] Any distracting edge clutter (yard signs, logos, stray UI) remains in the opener.
+- [ ] Any dark timelapse still looks muddy or turns a white subject into a featureless blob.
+- [ ] Any privacy violation (e.g., child face/chin/profile) appears in any frame or transition.
+- [ ] Playhead was not reset to `0.0` (`seek(0)`) or `saveProject` was not run.

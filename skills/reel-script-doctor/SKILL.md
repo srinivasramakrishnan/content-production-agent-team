@@ -48,7 +48,9 @@ Read `brands/<brand>/brand.md` (if present) for brand voice, tone boundaries (e.
 ---
 
 ## 4. Reading Speed, Timing & Intentional Line Breaks
-- **Card Density & Hold Budget:** Target **≤ 7 words per on-screen card** (one idea per card) and a **minimum 2.5-second hold** per text card (text-free visual teasers excepted) so every card is effortlessly readable muted at arm's length in <2 seconds.
+- **Physicality & Specificity in Hooks:** For physical creations, name the tangible real-world action clearly (`"Can you actually print your dog? / From ONE photo?"` beats vague digital phrasing like `"3D dogs"` or `"tiny 3D prints"`).
+- **Full-Width Top Real Estate for Beat 1:** Size the Beat 1 hook pill to use the full top safe width (`~90–94%` of canvas width) so the hook jumps off a phone screen at arm's length.
+- **Card Density & Hold Budget:** Target **≤ 7 words per on-screen card** (one idea per card) and a **minimum 2.5-second hold** per text card (text-free visual teasers and 1.5s fast process spins excepted) so every card is effortlessly readable muted at arm's length in <2 seconds.
 - **Plain English Over Niche Jargon:** Cut insider technical words (e.g., *"overhangs"*, slicer jargon) or ambiguous shorthand (e.g., *"bed"* when referring to a printer bed near a pet/kid). Write what a stranger understands instantly (*"Fluffy fur is the hardest part to print."*).
 - **High-Engagement Comment Prompts:** When the job is comments/community/shares, prefer open-ended story or personality prompts (*"tell me one funny thing your dog does"*) over low-effort 1-word label prompts (*"comment your breed"*).
 - **Spoken Timing (`beats.py`):** For voiceover or talking-head scripts, run `scripts/beats.py --target <seconds>` and fix every flag (hook >3s, any beat >4s without a visual change, 3+ abstract beats in a row, missing loop).

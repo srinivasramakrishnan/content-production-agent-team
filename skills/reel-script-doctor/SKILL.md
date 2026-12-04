@@ -48,10 +48,12 @@ Read `brands/<brand>/brand.md` (if present) for brand voice, tone boundaries (e.
 ---
 
 ## 4. Reading Speed, Timing & Intentional Line Breaks
-- **Reading Budget:** Target **2.5–3.5 words per second** (typically **6–12 words per beat**). A viewer must finish reading with at least 0.5–1.0s left to watch the footage.
+- **Card Density & Hold Budget:** Target **≤ 7 words per on-screen card** (one idea per card) and a **minimum 2.5-second hold** per text card (text-free visual teasers excepted) so every card is effortlessly readable muted at arm's length in <2 seconds.
+- **Plain English Over Niche Jargon:** Cut insider technical words (e.g., *"overhangs"*, slicer jargon) or ambiguous shorthand (e.g., *"bed"* when referring to a printer bed near a pet/kid). Write what a stranger understands instantly (*"Fluffy fur is the hardest part to print."*).
+- **High-Engagement Comment Prompts:** When the job is comments/community/shares, prefer open-ended story or personality prompts (*"tell me one funny thing your dog does"*) over low-effort 1-word label prompts (*"comment your breed"*).
 - **Spoken Timing (`beats.py`):** For voiceover or talking-head scripts, run `scripts/beats.py --target <seconds>` and fix every flag (hook >3s, any beat >4s without a visual change, 3+ abstract beats in a row, missing loop).
 - **Explicit `\n` Phrase Breaks:** Always write on-screen copy with intentional line breaks so phrases stay together and never orphan a word or split hyphenated letters (`Why L, F, E first,\nnot A, B, C?`).
-- **Vertical Split for Opener & Closer:** When the hero action sits in the center of the frame, split Beat 1 or the closing beat into **two separate vertical blocks** (top line at `y ≈ 0.22`, follow-up line entering `+0.75s` later at `y ≈ 0.78–0.82`) so the hands/subject sit cleanly framed in the middle.
+- **Vertical Split for Opener & Closer:** When the hero action sits in the center of the frame, split Beat 1 or the closing beat into **two separate vertical blocks** (top line at `y ≈ 0.20`, follow-up line at `y ≈ 0.80–0.83`) so faces/hands/subjects sit cleanly framed in the middle.
 
 ---
 
@@ -60,6 +62,16 @@ Before handing off any script, voiceover, or on-screen copy:
 1. Run `scripts/humanize.py draft.txt -o clean.txt --report` to strip invisible Unicode characters, em-dashes/curly quotes, and stock AI/IG slop terms from `scripts/slop.json`.
 2. Manually rewrite any **flagged structural tells** (`"It's not just X, it's Y"`, rule-of-three triads, rhetorical one-word questions like `"The result?"`, reflex follow bait).
 3. Run `scripts/detect.py draft.txt clean.txt` and aim for **PASS** (overall 70+, no single check below 55). Note: these are local heuristics, not third-party detector APIs — they catch the mechanical tells that make real viewers scroll past.
+
+---
+
+## 6. Script Doctor Self-Eval Gate (DO NOT HAND OFF SCRIPT IF…)
+Before passing final lines to `edits-video-editor`, verify every item passes:
+- [ ] **No Jargon / Ambiguity:** Zero niche terms a stranger wouldn't understand in 1 second, and zero ambiguous words (*"bed"*, *"plate"* without visual context).
+- [ ] **Card Length & Hold:** On-screen cards stay tight (≤7 words per card where possible, one idea per card) with ≥2.5s hold time.
+- [ ] **No Fabricated Numbers:** Zero guessed print times, hours, or stats.
+- [ ] **Hook & Human Gates Passed:** Top hook scored ≥50 in `hookscore.py` and copy scored PASS (70+) in `detect.py`.
+- [ ] **Comment CTA Depth:** Community/giveaway CTA invites a real story or personality detail rather than a generic 1-word label.
 
 ---
 

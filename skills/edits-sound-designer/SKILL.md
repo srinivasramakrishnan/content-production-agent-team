@@ -45,3 +45,13 @@ Following the "SFX last, restraint first" rule:
 - Never spam SFX on every text pop-up, every cut, or every beat.
 - Keep authentic natural room/action audio audible underneath the music mix.
 - Reset playhead (`seek(0)`) and run `saveProject` when done.
+
+---
+
+## 5. Sound Designer Self-Eval Gate (DO NOT DELIVER AUDIO MIX IF…)
+Before signing off on the audio mix, verify every item passes:
+- [ ] **60-Second Licensed Cap:** Total licensed music on the timeline (including any muted or stacked clips) is strictly ≤60s, and all unused audition tracks are deleted.
+- [ ] **No Awkward Vocal Cuts:** Instrumental tracks or looped acoustic intros never clip mid-lyric at the end of the reel.
+- [ ] **Restraint-First SFX:** At most 1 Whoosh on the single biggest narrative transition; soft Pops only on verified physical landings (zero SFX spam on text cards).
+- [ ] **Audible Mix & Clean Fades:** Music volume is explicitly set (`0.65–0.80`), gentle fade-in/out applied, and natural room/action audio stays gently audible underneath where appropriate.
+- [ ] **Saved Cleanly:** Playhead reset to `0.0` (`seek(0)`) and `saveProject` completed.

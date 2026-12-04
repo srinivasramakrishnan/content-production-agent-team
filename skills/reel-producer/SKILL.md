@@ -39,16 +39,18 @@ When planning a week (4–5 posts/week; at least 3 Reels for non-follower reach,
 ---
 
 ## 3. Pre-Flight Creative Brief (Mandatory Before Editing)
-Lock these 5 decisions before handing off to `reel-director` and `reel-script-doctor`:
+Lock these 6 decisions before handing off to `reel-director` and `reel-script-doctor`:
 1. **One Job Only:** Pick ONE primary goal — *Follows*, *Keyword-Comment Funnel (DM/lead)*, *Saves*, *Shares/Sends*, or *Trust/Authority*. Never ask one post to do everything.
 2. **Stranger Test (3-Second Front Door):** Could a stranger tell in 3 seconds this is for them? Name the exact viewer moment (*mirror*), not a generic topic.
-3. **Retention & Conversion Check (from `ig-growth-analyst` / Insights):**
+3. **Collab, Diversification & Palette Scope:** If the reel is a diversification piece or collab (e.g., `@brandA x @brandB`), explicitly state whether to **drop** the main channel's signature accent palette (e.g., don't force kid/pink branding onto a pet collab).
+4. **Retention & Payoff Timing Check (from `ig-growth-analyst` / Insights):**
    - Steep 0–3s drop → fix hook + immediate visual/audio energy.
+   - Late payoff (>12s before seeing the finished object) → require a **1-second text-free teaser flash** of the finished result at `0:03–0:04` so viewers stay for the process.
    - 3–8s slide → add a clear **Rehook** (misdiagnosis reframe, contradiction, or curiosity loop).
-   - Late drop → cut dead end cards; place the CTA directly over the climax visual so it loops cleanly.
+   - Weak ending → end on the **real emotional hero** (human/pet with the finished object), never on a laptop or dead end card.
    - **High views, low follows → Profile problem, not a Reel problem.** Hand off to `ig-growth-analyst` for a 100-point profile audit before rewriting hooks.
-4. **Next Chapter (Part 2 Named Before Posting Part 1):** Decide what comes next so the closing beat gives a concrete reason to follow.
-5. **Single On-Screen CTA:** Put **one** clear CTA on screen (e.g., `Comment <KEYWORD>`). Move any secondary CTA (e.g., `Follow for Part 2`) into the caption so on-screen attention isn't split.
+5. **Next Chapter (Part 2 / Giveaway Terms Locked Before Posting):** Decide what comes next so the closing beat gives a concrete reason to follow. If running a giveaway/contest CTA, lock the **selection method** (e.g. *at random*), **winner date**, and **shipping scope** (e.g. *US shipping on me*) right in the brief.
+6. **Single On-Screen CTA:** Put **one** clear CTA on screen. Move any secondary CTA into the caption so on-screen attention isn't split.
 
 ---
 
@@ -59,6 +61,16 @@ Before finalizing a script or rough cut, run a fast sequential pass across these
 3. **Faceless / Visual Producer:** Confirm every on-screen line matches what is visually happening in that exact frame (zero mismatch between text and footage).
 4. **Retention Editor:** Walk the timeline with a stopwatch (or `beats.py`); cut any filler beat, duplicate shot, or slow text transition where a viewer would swipe.
 5. **Positioning Strategist:** Replace vague or salesy claims with **radically honest specificity** and tactile authority.
+
+---
+
+## 5. Producer Self-Eval Gate (DO NOT APPROVE BRIEF OR EXPORT IF…)
+Before handing off or clearing a reel for publish, reflect honestly against these 5 hard fail conditions:
+- [ ] **Late Payoff:** The viewer waits >10s without even a 1-second glimpse of the finished result.
+- [ ] **Wrong Ending:** The reel ends on a laptop/workspace shot when a real-world human or pet hero asset exists.
+- [ ] **Forced Brand Palette:** A diversification or collab reel forces off-theme brand colors or audience framing.
+- [ ] **Incomplete Giveaway/CTA Terms:** A giveaway CTA omits winner date, random/fair selection method, or shipping scope.
+- [ ] **Unverified Claims:** Any duration, cost, or outcome number was guessed instead of verified from real data.
 
 ## Handoff & Logging
 - Pass the locked 1-page **Creative Brief** (one job, hook formula, beat arc, Part 2 tease, single CTA) to `reel-director` and `reel-script-doctor` (or `ig-carousel-designer` for swipe posts).

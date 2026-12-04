@@ -34,7 +34,7 @@ Read:
 
 ## 2. Profile-Grid-Safe 9:16 Cover Image
 1. **Emotional Hero Frame > Desk/Laptop Shot:** Always choose a sharp, text-free, privacy-compliant frame of a **real smiling person or pet with the finished creation** over a laptop/desk shot whenever available. Keep the frame wide enough that the face is the hero.
-2. **Intentional Palette Flexibility (Diversification & Collabs):** For a collab (`@brandA × @brandB`) or diversification reel outside the main sub-niche, do **not** force the channel's signature accent color (e.g., dark pink) if it clashes with the subject — use clean neutral high-contrast black pills (`rgba(0,0,0,204)`) with bold white text instead.
+2. **Profile Grid Cohesion vs. Collab Reel Styling:** Even when a collab (`@brandA × @brandB`) or diversification reel uses neutral black-pill styling *inside the video*, **keep the profile cover aligned with the channel's canonical design system** by default so the profile grid stays visually cohesive — only break grid color consistency if the user explicitly requests it.
 3. **3:4 Grid Crop (`Y = 240–1680` on `1080×1920`):** Both the hero subject AND the entire text hierarchy must sit inside the 3:4 profile grid crop:
    - **Top Eyebrow Badge:** 3–6 uppercase words signaling the topic/category at thumbnail size.
    - **Bottom Headline:** 4–7 words stating the payoff or emotional hook (never overlapping the hero face or paws/hands).

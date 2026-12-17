@@ -53,9 +53,11 @@ brands/<your-brand>/
 
 ## Credits & License
 
-This repo brings together two parts:
+This repository is licensed under the **[MIT License](LICENSE)** (Copyright (c) 2026 Srinivas Ramakrishnan).
+
+It brings together two parts:
 
 - **Original studio workflow & Edits MCP production:** The 10-role studio structure, `reel-director`, `edits-video-editor`, `edits-sound-designer`, privacy and frame-check gates, and swappable Brand Context Packs.
 - **Vendored scripts & Instagram frameworks:** The six local Python tools (`hookscore.py`, `beats.py`, `humanize.py`, `detect.py`, `caption.py`, `swipe.py`), JSON configs (`hooks.json`, `slop.json`, `rubric.json`), and Instagram analytics, profile, carousel, repurposing, and community workflows are adapted from **[Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)** by Jake Schincariol ([opusjake.ai](https://opusjake.ai)), used under the **MIT License**.
 
-See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) for the full MIT license and copyright notice.
+See [LICENSE](LICENSE) for this repository's MIT License and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) for third-party copyright notices.

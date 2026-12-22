@@ -36,6 +36,7 @@ Follow strict studio order:
 - **No Thin White Text on Bright Footage (HARD RULE):** Never place bare or thin white text with only a drop shadow over white subjects, white prints, bright skies, or laptop screens. Use **bold sans-serif white text on a solid black pill at ~80% opacity (`rgba(0,0,0,204)`)**, large enough to read at arm's length at 50% screen brightness. (Pre-render crisp anti-aliased pills onto staged clips via Pillow/FFmpeg if Edits' native text lacks a solid pill backing.)
 - **No Bubble / Distracting Word-Popping by Default:** Avoid cartoon bubble fonts and word-by-word reveal animations (they force viewers to chase popping words right up to the cut).
 - **Clean Brand Font + Instant Readability:** Set the brand's clean bold sans-serif font (e.g., `AvenirNext-Bold`) and `setTextAnimation(animation="none")` so the entire phrase appears immediately on frame 1.
+- **Consistent In-Reel Text Color (HARD RULE):** Keep **all** in-video story/process caption cards one consistent primary color (**Pure White `#FFFFFF`**). Never alternate cards between white and an accent color mid-video — reserve brand accent colors strictly for covers, eyebrow badges, or a single consistent CTA element.
 - **Reels Safe Zones (Normalized `0..1`, top-left origin):**
   - Upper text / above-subject: `y = 0.18–0.23`
   - Lower text: `y = 0.78–0.83` (never below `0.85` where IG caption UI sits)

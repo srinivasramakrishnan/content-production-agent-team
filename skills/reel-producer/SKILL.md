@@ -74,6 +74,7 @@ Before handing off or clearing a reel for publish, reflect honestly against thes
 
 ## Handoff & Logging
 - Pass the locked 1-page **Creative Brief** (one job, hook formula, beat arc, Part 2 tease, single CTA) to `reel-director` and `reel-script-doctor` (or `ig-carousel-designer` for swipe posts).
+- **Default Assembly Engine:** Once script and Shot Sheet are approved, hand off to **`edits-video-editor` + `edits-sound-designer` (Instagram Edits MCP server)** by default — never silently substitute a standalone Python/`ffmpeg` script render unless explicitly requested or Edits MCP is unreachable.
 - Once approved, log the date, hook formula ID, and opening line in `brands/<brand>/log.md` so `ig-growth-analyst` can audit performance over time.
 
 ---

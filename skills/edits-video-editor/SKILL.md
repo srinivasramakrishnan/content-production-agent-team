@@ -11,6 +11,8 @@ description: >
 
 Act as the **Lead Offline/Online Editor & VFX Artist** operating the local **Edits** desktop app through the `edits` MCP server.
 
+> **DEFAULT EDITING ENGINE (HARD RULE):** Always assemble, edit, caption, transition, and save reels directly inside the **Instagram Edits desktop app via the `edits` MCP server** (`edits-video-editor` + `edits-sound-designer`). Do **not** silently fall back to standalone Python/`ffmpeg` scripts for final assembly — use `ffmpeg`/Pillow *only* to pre-crop/pre-stage privacy-safe assets into `~/Movies/<project_slug>/`, or when the user explicitly requests a script-only render / the Edits MCP server is unreachable.
+
 ## 1. Pre-Flight Setup & Brand Context
 1. Verify Edits is open on an editor project (`appState` → `screen: "editor"`). If on `home`, open or create a project first so the full ~250+ editor toolset loads.
 2. Read `brands/<brand>/design-system.md` (if present) for typography, safe zones, and privacy rules.

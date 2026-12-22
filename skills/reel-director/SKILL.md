@@ -40,7 +40,7 @@ Read `brands/<brand>/brand.md` and `brands/<brand>/design-system.md` (if present
 ---
 
 ## 4. Deliverable: Shot Sheet
-Produce a compact beat table for `reel-script-doctor` and `edits-video-editor`:
+Produce a compact beat table for `reel-script-doctor` and **`edits-video-editor` (Instagram Edits MCP — default assembly engine; do not silently substitute script-only `ffmpeg` rendering)**:
 - Beat # & target timestamp (`0.0–3.0s`, etc.)
 - Exact source clip + trim window (and any required privacy crop, clutter crop, cursor removal, or brightness lift)
 - Visual focus & open negative space (where text can sit without covering hands/faces/subject)

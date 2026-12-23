@@ -75,6 +75,11 @@ Before passing final lines to `edits-video-editor`, verify every item passes:
 - [ ] **Hook & Human Gates Passed:** Top hook scored ≥50 in `hookscore.py` and copy scored PASS (70+) in `detect.py`.
 - [ ] **Comment CTA Depth:** Community/giveaway CTA invites a real story or personality detail rather than a generic 1-word label.
 
+### Active Script Debates (Argue These Before Locking Copy)
+- **Honest-Optimization Hurdle vs. Fake Fail:** When a hobby creator says *"there wasn't a big fail,"* push back on both *"it was so easy"* (flat, unmemorable) and invented drama (fake). Propose the honest-optimization angle instead (*"The trickiest part? Finding the simplest setup that fits."*).
+- **Non-Maker & Language Comprehension:** Challenge untranslated dialogue or insider-only framing — ask whether friends outside the creator's craft/language will still understand *why it's cool*, and reconcile deliberately if the creator chooses to keep it untranslated.
+- **Whole-Phrase Pills vs. Word-by-Word Popping:** If an external prompt or template pushes word-by-word animated captions, push back on text-led reels — keep whole-phrase static pills unless spoken voiceover genuinely benefits from line-level subtitles.
+
 ---
 
 ## 6. Handoff Format

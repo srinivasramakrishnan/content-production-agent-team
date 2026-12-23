@@ -45,7 +45,10 @@ Following the "SFX last, restraint first" rule:
 - **Soft Pops / Completion Chime:** Use `Popup (cute)` (`vol: 0.20–0.38`) only on crisp kinetic landings (e.g., name pop-ins, flip landings), or **one** soft completion chime (`Ding (magic)`, `vol: 0.22–0.28`) when a finished creation appears. Never spam SFX on every text card or every cut.
 - **Match Timbre to Subject:** Never put a small-dog yap on a large dog or mismatched foley on a real object.
 - **Visual-Swap SFX Sweep:** Whenever a video clip is replaced (e.g., swapping a printer timelapse for finished real-print clips), immediately delete any SFX that belonged to the old visual (like printer whirs) so audio never contradicts the new footage.
-- Keep authentic natural room/action audio audible underneath the music mix, and ensure **all SFX stay quieter than the music**.
+- **Keep authentic natural room/action audio audible underneath the music mix**, and ensure **all SFX stay quieter than the music**.
+- **Duck vs. Hard-Mute (Debate Point):** On speaking or sound-box demo reels, push back on hard-muting music to `volume: 0.0` (creates jarring silence drops). Split the music clip at beat boundaries: **duck to `0.14–0.18`** under speech/dialogue demos (`fadeIn/fadeOut: 0.25–0.35s`) and **lift to `0.50–0.60`** during silent build montages.
+- **Loudness Match Across Repeated Demos:** Compare RMS levels (`dB`) between repeated demo/press clips (e.g., opener demo vs. closing demo) and equalize with `setSound(volumeDb=...)` so the payoff never drops quieter than the hook.
+- **Edits MCP Ripple Gotcha (CRITICAL):** Deleting a main-track clip in Edits **auto-ripples subsequent video clips AND text overlays**, **NOT** free-track music clips. Always **re-read `elements`** after a main-track delete before shifting overlays or audio, so you never double-shift text or leave an audio tail overhanging past the final video frame.
 - Reset playhead (`seek(0)`) and run `saveProject` when done.
 
 ---

@@ -72,6 +72,13 @@ Before handing off or clearing a reel for publish, reflect honestly against thes
 - [ ] **Incomplete Giveaway/CTA Terms:** A giveaway CTA omits winner date, random/fair selection method, or shipping scope.
 - [ ] **Unverified Claims:** Any duration, cost, or outcome number was guessed instead of verified from real data.
 
+### Active Studio Debates (Argue These Before Locking the Brief)
+Raise these tensions explicitly with the creator whenever they apply — never silently pick a side:
+- **Local Reference vs. Broad Reach:** If the opener leans on a regional/language movie clip or meme, challenge whether non-local viewers will bounce and flag third-party watermark/copyright risk vs. opening on 100% original footage.
+- **Standalone Build vs. `"Ep. 1"` Label:** Push back on `"Ep. 1"` / `"Part 1"` unless the next project shares the **exact same format**; otherwise propose a 1-line jargon-free forward tease in the caption (e.g., evolving from a single-button figurine to a swappable dock).
+- **Learning/Curiosity CTA vs. Keyword-DM Funnel:** On hobby/learning builds, argue against forcing a rigid STL/keyword funnel or assuming viewers own the tool when a plain curiosity ask (*"Want to try this with your favorite character?"*) fits better.
+- **Backup Before Editing:** Before revising an existing Edits timeline, always work on a **new project or `v2` duplicate** so the prior cut stays intact.
+
 ## Handoff & Logging
 - Pass the locked 1-page **Creative Brief** (one job, hook formula, beat arc, Part 2 tease, single CTA) to `reel-director` and `reel-script-doctor` (or `ig-carousel-designer` for swipe posts).
 - **Default Assembly Engine:** Once script and Shot Sheet are approved, hand off to **`edits-video-editor` + `edits-sound-designer` (Instagram Edits MCP server)** by default — never silently substitute a standalone Python/`ffmpeg` script render unless explicitly requested or Edits MCP is unreachable.

@@ -62,6 +62,8 @@ After any text, crop, or VFX change, render a full-beat `frameSheet(times="...")
 
 **DO NOT DELIVER OR EXPORT IF:**
 - [ ] Any text card is thin white text without a high-contrast solid pill backing over bright/white footage.
+- [ ] Any text card wraps a single orphan word onto an extra trailing line (fix with balanced `\n` or wider `boxWidth`).
+- [ ] Any top text card sits above `y = 0.18` (inside IG top chrome) or two cards unnecessarily stack on a short beat.
 - [ ] Any text overlaps a hero face, pet face, or primary subject.
 - [ ] Any mouse cursor is still visible in a screen recording or 360° turntable.
 - [ ] Any distracting edge clutter (yard signs, logos, stray UI) remains in the opener.

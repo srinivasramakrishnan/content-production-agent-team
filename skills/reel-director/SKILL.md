@@ -26,12 +26,15 @@ Read `brands/<brand>/brand.md` and `brands/<brand>/design-system.md` (if present
    - Keep shots with minor physical/print artifacts **wide** so the emotional hero (e.g., smiling pet or person) stays the focus rather than zooming onto the flaw.
 5. **Subject Disambiguation:** When 2+ similar subjects appear (e.g., two pets or two prototypes), lock exact left/right identity in the Shot Sheet and add brief name labels + arrows (with snappy spring pop-in VFX) in Beat 1 so viewers never mix them up.
 6. **Action & Tactile Close-Ups Over Unreadable Screenshots:** Never put dense desktop/slicer screenshots with tiny numbers on a phone screen — replace with a tactile close-up of the actual 3D model, texture, or physical object.
+7. **Third-Party Clip & Watermark Gate (Stage 0 Debate Point):** Never assume a visible studio/channel watermark derisks copyright — it **proves ownership** and can suppress Instagram recommendation reach. Explicitly challenge keeping any third-party clip, weigh whether it lands for the creator's broader geographic/language audience, and default to **100% original footage on frame 1** unless the creator knowingly opts into the risk.
+8. **Visual Grid + `0.2s` RMS Audio-Envelope Trim Rule:** For any talking or sound-demo clip, never trim blind — pair a timestamped **visual frame grid** (to catch the exact button press/action frame) with a **`0.2s` RMS audio envelope** (to trim dead air without chopping dialogue mid-word).
 
 ---
 
 ## 3. Pacing & Structure Rules
 - **Early Payoff Teaser (`0:03–0:04`):** Whenever the full reveal happens after `0:12`, insert a **1-second text-free visual flash** of the finished result right after the hook (`0:03–0:04`) so viewers see what they are staying for.
 - **Process / Turntable Cap (`≤1.5s` each):** Keep 360° model spins and process clips to **1.5s max** (sharpest middle of the motion only) so viewers reach the rehook fast with zero mid-reel drag.
+- **Spec / Measurement B-Roll Cap (`≤2.2s` total):** Never stack 3–4 consecutive caliper or measurement stills (instant skip for non-makers). Cap at **1–2 crisp upright shots (`~2s` total)** and immediately flag sideways/rotated photos.
 - **No Redundant Transition Stills:** Never insert a standalone still setup shot (e.g., single print on plate) right before the real reveal — cut directly into the reveal and place the transition line on the first `1.5–1.8s` of the reveal clip.
 - **Unified Hero Ending (`3.5–4.0s`, No Duplicate Cut):** Merge the final emotional hero shot and CTA into **one continuous shot** (gentle `100% → 105%` slow push-in only, `0.8s` pure unobstructed hero → CTA pills fade in above & below the face) rather than cutting between two copies of the same still.
 - **Target Duration:** `15–26s` depending on story arc; every shot earns its seconds. Cut redundant opener/closer clips ruthlessly.

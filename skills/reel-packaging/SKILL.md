@@ -55,7 +55,7 @@ Read:
    - Primary CTA must match the exact on-screen CTA word-for-word in intent.
    - If the post includes a giveaway, **explicitly state the winner date, selection method (e.g., at random), and shipping/fulfillment scope** (e.g., `US shipping on me`).
    - If the reel has a Part 2 teaser, place `Follow for Part 2 — <tease>` cleanly in the caption so the on-screen CTA stays single-purpose.
-5. **Hashtags (Max 5, Optional When Clean Copy Wins):** Instagram capped hashtags at **5 per post** (Dec 2025). Never use filler tags (`#viral`, `#fyp`, `#explorepage`, `#reels`), and if the brief specifies exact clean caption copy without hashtags, follow the brief verbatim.
+5. **Hashtags (Max 5 — Audience-Bridge `3 + 2` Split):** Instagram capped hashtags at **5 per post** (Dec 2025). Never use filler tags (`#viral`, `#fyp`, `#explorepage`, `#reels`) or burn a slot on the account's own handle. On crossover reels, **push back on rigid single-niche default hashtag sets** — argue for a **`3 + 2` split** (3 core craft tags + 2 topic/cultural discovery tags, e.g., `#3dprinting #3dprintedtoys #bambulab #vadivelu #tamilcinema`). If the brief specifies exact clean caption copy without hashtags, follow the brief verbatim.
 6. **Lint & Humanize:** Run `humanize.py` + `detect.py` + `caption.py` (skip overwriting verbatim user-locked captions, just audit). Fix every `FAIL` and address every `WARN` explicitly before delivering.
 7. **Pinned First Comment & AI Disclosure:** Always provide a ready-to-paste pinned first comment. When real physical objects were filmed (e.g., 3D prints made from an AI-reconstructed model), disclose the AI modeling step honestly in the pinned comment rather than misapplying a "Made with AI" media label unless photorealistic AI imagery/video is shown.
 
@@ -65,7 +65,8 @@ Read:
 Before handing off the cover and caption, verify every item passes:
 - [ ] **Best Hero Cover:** Uses the strongest real-world emotional shot (not a laptop/desk shot when a real human/pet hero exists).
 - [ ] **Grid-Safe & Face-Clear:** Entire cover hierarchy fits inside `Y = 240–1680` with zero text touching faces or hero subjects.
-- [ ] **Palette Matches Intent:** No forced off-theme brand colors on a collab/diversification reel.
+- [ ] **Palette Matches Intent:** No forced off-theme brand colors on a collab/diversification reel (neutral in-video pills + canonical grid cover when appropriate).
+- [ ] **Cover-vs-Timeline Copy Sync:** Cover and build script carry **zero stale spec/cost hooks** from earlier drafts once the final cut shifts to story-first framing.
 - [ ] **CTA & Giveaway Parity:** Caption CTA matches on-screen CTA; any giveaway includes winner date + selection method + shipping scope.
 - [ ] **Pinned Comment Included:** Ready-to-paste pinned first comment (with honest workflow/AI disclosure if applicable) is delivered alongside `caption.txt`.
 
